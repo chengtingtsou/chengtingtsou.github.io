@@ -38,11 +38,6 @@ const wps=[
  {a:"Tsou, C.-T., Chen, M.-H., & Kim, D.-H.",t:"Selective absence in socio-technical transitions: Taiwan’s automotive electrification under geopolitical constraints"},
  {a:"Tsou, C.-T., & Kim, D.-H.",t:"Benchmarking as an interpretive process: Understanding patterned divergence under a dominant design"}
 ];
-const media=[
- {l:"zh",d:"2026.05.26",s:"經濟日報・產學研訓",t:"飛行汽車不只是「會飛的車」 中大鄒承廷解析低空經濟下的新產業形成",u:"https://money.udn.com/money/story/5723/9525009"},
- {l:"en",d:"2026.05.25",s:"NCU News, Academic News",t:"The rise of the low-altitude economy: NCU Assistant Professor Cheng-Ting Tsou analyzes the emergence of the flying car industry",u:"https://ncusec.ncu.edu.tw/news/en/headlines_content.php?H_ID=4688"},
- {l:"en",d:"",s:"Adam Smith Business School, University of Glasgow · Alumni profile",t:"Alumni profile: Cheng-ting Tsou",u:"https://www.gla.ac.uk/schools/business/alumni/alumniprofiles/headline_1295665_en.html"}
-];
 const edu=[
  {w:"2021–2025",zh:"策略與科技管理 博士",en:"PhD, Strategy & Technology Management",o:"Adam Smith Business School, University of Glasgow"},
  {w:"2018–2021",zh:"分析學 碩士",en:"MS, Analytics",o:"Georgia Institute of Technology"},
@@ -95,5 +90,8 @@ const ind=[
 /* 公告：最新的放最上面。l:"zh" 或 "en" 代表只在該語言顯示 */
 const news=[
  {d:"2026.11.30",cz:"獲獎",ce:"Award",tz:"鄒承廷老師獲選國立中央大學 2027 年國鼎青年學者",te:"Dr Cheng-Ting Tsou named a 2027 Kuo-Ting Young Scholar by National Central University",bz:"鄒老師繼 2026 年後，再度獲選國立中央大學國鼎青年學者。",be:"Dr Tsou has been selected as an NCU Kuo-Ting Young Scholar for a second year, following the 2026 award."},
- {d:"2026.09.25",cz:"論文刊登",ce:"Publication",tz:"〈綠能轉型治理機制在邊陲地區的重構：以金門為例〉刊登於《產業與管理論壇》第 28 卷第 3 期",te:"“Reconfiguring governance mechanisms of green energy transition in peripheral regions: The case of Kinmen” published in Industry and Management Forum, 28(3)",bz:"鄒承廷、洪于婷合著，以金門為例，探討綠能轉型治理機制在邊陲地區如何重構。",be:"Co-authored with Yu-Ting Hung, the article examines how green energy transition governance is reconfigured in peripheral regions, using Kinmen as the case.",u:"https://www.if.itri.org.tw/ArticleView.aspx?v=357"}
+ {d:"2026.10.05",l:"en",cz:"媒體報導",ce:"In the media",tz:"格拉斯哥大學亞當斯密商學院校友專訪",te:"Alumni profile: Cheng-ting (Steven) Tsou, PhD in Management, 2025",bz:"",be:"Adam Smith Business School, University of Glasgow",u:"https://www.gla.ac.uk/schools/business/alumni/alumniprofiles/headline_1295665_en.html"},
+ {d:"2026.09.25",cz:"論文刊登",ce:"Publication",tz:"〈綠能轉型治理機制在邊陲地區的重構：以金門為例〉刊登於《產業與管理論壇》第 28 卷第 3 期",te:"“Reconfiguring governance mechanisms of green energy transition in peripheral regions: The case of Kinmen” published in Industry and Management Forum, 28(3)",bz:"鄒承廷、洪于婷合著，以金門為例，探討綠能轉型治理機制在邊陲地區如何重構。",be:"Co-authored with Yu-Ting Hung, the article examines how green energy transition governance is reconfigured in peripheral regions, using Kinmen as the case.",u:"https://www.if.itri.org.tw/ArticleView.aspx?v=357"},
+ {d:"2026.05.26",l:"zh",cz:"媒體報導",ce:"In the media",tz:"飛行汽車不只是「會飛的車」 中大鄒承廷解析低空經濟下的新產業形成",te:"",bz:"經濟日報・產學研訓",be:"",u:"https://money.udn.com/money/story/5723/9525009"},
+ {d:"2026.05.25",l:"en",cz:"媒體報導",ce:"In the media",tz:"",te:"The rise of the low-altitude economy: NCU Assistant Professor Cheng-Ting Tsou analyzes the emergence of the flying car industry",bz:"",be:"NCU News, Academic News",u:"https://ncusec.ncu.edu.tw/news/en/headlines_content.php?H_ID=4688"}
 ];
