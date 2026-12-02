@@ -39,7 +39,7 @@ const wps=[
  {a:"Tsou, C.-T., & Kim, D.-H.",t:"Benchmarking as an interpretive process: Understanding patterned divergence under a dominant design"}
 ];
 const edu=[
- {lg:"glasgow",w:"2021–2025",zh:"策略與科技管理 博士",en:"PhD, Strategy & Technology Management",o:"Adam Smith Business School, University of Glasgow"},
+ {lg:"glasgow",w:"2021–2025",zh:"策略與科技管理 博士",en:"PhD in Management, Strategy & Technology Management",o:"Adam Smith Business School, University of Glasgow"},
  {lg:"gatech",w:"2018–2021",zh:"分析學 碩士",en:"MS, Analytics",o:"Georgia Institute of Technology"},
  {lg:"escp",w:"2014–2016",zh:"管理碩士",en:"Master in Management",o:"ESCP Europe"},
  {lg:"nccu",w:"2014–2016",zh:"企業管理碩士（MBA）",en:"MBA",o:"National Chengchi University"},
