@@ -221,3 +221,6 @@ html[data-lang=zh] nav .brand .zh,html[data-lang=en] nav .brand .en{display:bloc
 @media(max-width:760px){.contactgrid,.cform{grid-template-columns:minmax(0,1fr)}}
 .cform button.more{background:var(--navy);color:#fff;padding:12px 32px;border-radius:999px;font-size:16px}
 .cform button.more:hover{background:var(--acc)}
+footer .visitsrow{display:flex;justify-content:flex-end;padding-top:0;margin-top:-8px}
+#visits{font-size:13px;color:var(--mute)}
+@media(max-width:600px){nav .links{flex-wrap:nowrap}nav .links a{font-size:14px;padding:8px 2px;white-space:nowrap}}
