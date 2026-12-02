@@ -195,3 +195,29 @@ nav .brand{overflow:hidden}
 html[data-lang=zh] nav .brand .zh,html[data-lang=en] nav .brand .en{display:block;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
 @media(max-width:600px){nav .brand{margin-right:0;width:100%}}
+/* contact page */
+.textlink{display:inline-block;margin-top:14px;margin-left:14px;color:var(--sky);text-decoration:underline;text-underline-offset:3px}
+.recruit .textlink{margin-left:16px}
+#recruit .textlink{margin-left:0;margin-top:12px}
+.contactgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(28px,5vw,72px);align-items:start}
+.cintro{font-size:17px;line-height:1.8;margin:0 0 24px}
+.cinfo{margin:0;border-top:2px solid var(--ink)}
+.cinfo>div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.cinfo dt{font-size:14px;color:var(--mute)}.cinfo dd{margin:0}
+.cform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+.cform label{display:grid;gap:6px}
+.cform .full{grid-column:1/-1}
+.cform .lt{font-size:14px;font-weight:600;color:var(--ink)}
+.cform .lt b,.consent b{color:#c0392b;font-weight:600;margin-left:2px}
+.cform input:not([type=checkbox]),.cform select,.cform textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:8px;padding:10px 12px;width:100%}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
+.cform textarea{resize:vertical;min-height:140px}
+.consent{grid-template-columns:auto minmax(0,1fr)!important;align-items:start;font-size:15px}
+.consent input{width:18px;height:18px;margin-top:3px}
+.cform button.more{border:0;cursor:pointer;font:inherit;font-weight:600;margin-top:0}
+.cform button[disabled]{opacity:.6;cursor:wait}
+.cstatus{margin:12px 0 0;font-size:15px}.cstatus.good{color:#00806f}.cstatus.bad{color:#c0392b}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media(max-width:760px){.contactgrid,.cform{grid-template-columns:minmax(0,1fr)}}
+.cform button.more{background:var(--navy);color:#fff;padding:12px 32px;border-radius:999px;font-size:16px}
+.cform button.more:hover{background:var(--acc)}
