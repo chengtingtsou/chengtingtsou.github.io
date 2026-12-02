@@ -19,10 +19,35 @@ put("certs",()=>certs.map(c=>`<li><span class="zh">${esc(c[1])}</span><span clas
 const cats_of=n=>[].concat(n.ce).map((e,i)=>[e,[].concat(n.cz)[i]]);
 const nitem=n=>`<li class="${n.l||""}" data-c="${esc([].concat(n.ce).join("|"))}"><span class="nd">${esc(n.d)}</span><div>${cats_of(n).map(([e,z])=>`<span class="nc"><span class="zh">${esc(z)}</span><span class="en">${esc(e)}</span></span>`).join(" ")}<div class="nt">${n.u?`<a href="${esc(n.u)}">`:""}<span class="zh">${esc(n.tz)}</span><span class="en">${esc(n.te)}</span>${n.u?"</a>":""}</div>${(n.bz||n.be)?`<p class="nb"><span class="zh">${esc(n.bz)}</span><span class="en">${esc(n.be)}</span></p>`:""}</div></li>`;
 put("latestNews",()=>[...news.filter(n=>n.l!=="en").slice(0,3).map(n=>({...n,l:"zh"})),...news.filter(n=>n.l!=="zh").slice(0,3).map(n=>({...n,l:"en"}))].map(nitem).join(""));
-put("newsList",()=>news.map(nitem).join(""));
-const fl=document.getElementById("filters");
-if(fl){const cats=[...new Map(news.flatMap(cats_of)).entries()];fl.innerHTML=`<button type="button" data-f="" aria-pressed="true"><span class="zh">全部</span><span class="en">All</span></button>`+cats.map(([e,z])=>`<button type="button" data-f="${esc(e)}" aria-pressed="false"><span class="zh">${esc(z)}</span><span class="en">${esc(e)}</span></button>`).join("");
-fl.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;const f=b.dataset.f;fl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll("#newsList li").forEach(li=>{li.hidden=!!f&&!li.dataset.c.split("|").includes(f)})})}
+const nl=document.getElementById("newsList");
+if(nl){
+ const PER=10,st={f:"",q:"",p:1},fl=document.getElementById("filters"),qi=document.getElementById("newsSearch"),cnt=document.getElementById("newsCount"),pg=document.getElementById("newsPager"),rt=document.documentElement;
+ const lang=()=>rt.dataset.lang==="en"?"en":"zh";
+ const hay=n=>[n.d,...[].concat(n.cz),...[].concat(n.ce),n.tz,n.te,n.bz,n.be].join(" ").toLowerCase();
+ const cats=[...new Map(news.flatMap(cats_of)).entries()];
+ fl.innerHTML=`<button type="button" data-f="" aria-pressed="true"><span class="zh">全部</span><span class="en">All</span></button>`+cats.map(([e,z])=>`<button type="button" data-f="${esc(e)}" aria-pressed="false"><span class="zh">${esc(z)}</span><span class="en">${esc(e)}</span></button>`).join("");
+ const render=(scroll)=>{
+  const L=lang(),q=st.q.trim().toLowerCase();
+  qi.placeholder=L==="en"?"Search news by title or content":"搜尋公告標題或內容";
+  const list=news.filter(n=>(!n.l||n.l===L)&&(!st.f||[].concat(n.ce).includes(st.f))&&(!q||q.split(/\s+/).every(w=>hay(n).includes(w))));
+  const pages=Math.max(1,Math.ceil(list.length/PER));st.p=Math.min(Math.max(1,st.p),pages);
+  nl.innerHTML=list.length?list.slice((st.p-1)*PER,st.p*PER).map(nitem).join(""):`<li class="empty"><span class="zh">沒有符合的公告</span><span class="en">No matching news</span></li>`;
+  cnt.innerHTML=`<span class="zh">共 ${list.length} 則</span><span class="en">${list.length} item${list.length===1?"":"s"}</span>`;
+  let h=`<button type="button" data-go="${st.p-1}" ${st.p===1?"disabled":""}>‹ <span class="zh">上一頁</span><span class="en">Previous</span></button>`;
+  for(let i=1;i<=pages;i++)h+=`<button type="button" class="num" data-go="${i}" ${i===st.p?'aria-current="page"':""}>${i}</button>`;
+  h+=`<button type="button" data-go="${st.p+1}" ${st.p===pages?"disabled":""}><span class="zh">下一頁</span><span class="en">Next</span> ›</button>`;
+  h+=`<span class="jump"><span class="zh">跳至第</span><span class="en">Go to page</span> <input type="number" id="pageJump" min="1" max="${pages}" value="${st.p}" inputmode="numeric" aria-label="Page"> <span class="zh">頁（共 ${pages} 頁）</span><span class="en">of ${pages}</span> <button type="button" data-jump><span class="zh">前往</span><span class="en">Go</span></button></span>`;
+  pg.innerHTML=h;
+  if(scroll)document.getElementById("news").scrollIntoView({behavior:"smooth",block:"start"});
+ };
+ fl.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;st.f=b.dataset.f;st.p=1;fl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+ qi.addEventListener("input",()=>{st.q=qi.value;st.p=1;render()});
+ const jump=()=>{const v=parseInt(document.getElementById("pageJump").value,10);if(v){st.p=v;render(true)}};
+ pg.addEventListener("click",ev=>{if(ev.target.closest("button[data-jump]"))return jump();const b=ev.target.closest("button[data-go]");if(!b||b.disabled)return;st.p=+b.dataset.go;render(true)});
+ pg.addEventListener("keydown",ev=>{if(ev.key==="Enter"&&ev.target.id==="pageJump"){ev.preventDefault();jump()}});
+ new MutationObserver(()=>{st.p=1;render()}).observe(rt,{attributes:true,attributeFilter:["data-lang"]});
+ render();
+}
 const page=document.body.dataset.page;document.querySelectorAll("nav .links a").forEach(a=>{if(a.dataset.p===page)a.classList.add("on")});
 const root=document.documentElement,btn=document.getElementById("langBtn");
 const setLang=l=>{root.dataset.lang=l;root.lang=l==="zh"?"zh-Hant":"en";btn.textContent=l==="zh"?"EN":"中文";try{localStorage.setItem("lang",l)}catch(e){}};
