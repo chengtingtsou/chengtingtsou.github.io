@@ -130,3 +130,54 @@ nav .links a.on{color:var(--sky);font-weight:700}
 .picard img{width:96px;height:120px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
 .picard p{margin:0;flex:1 1 300px}
 @media(max-width:600px){.biogrid{grid-template-columns:minmax(0,1fr)}.biophoto{max-width:200px;order:-1}}
+/* home photo band (after rnd2027) */
+.photoband{position:relative;isolation:isolate;padding:clamp(56px,8vw,120px) max(5vw,16px);background:#222 url(mgmt.jpg) 50% 72%/cover no-repeat;color:#fff}
+.photoband::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(0,0,0,.55)}
+.photoband p{margin:0;max-width:28em;font:400 clamp(21px,2.3vw,30px)/1.5 "Noto Sans TC","Archivo",sans-serif}
+.hometop{padding-bottom:clamp(28px,4vw,48px)}
+.pi .alt{margin-left:18px}
+/* home facts: compact two-column table */
+.factsband{padding-bottom:0}
+.factlist{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(3,auto);column-gap:clamp(24px,4vw,56px);border-top:2px solid var(--ink)}
+.factlist>div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.factlist dt{font-size:14px;color:var(--mute)}
+.factlist dd{margin:0;font-size:16px;line-height:1.55}
+.nw{white-space:nowrap}
+/* research interests: 4 columns */
+#research .tags{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#research .tags li{text-align:center;padding:10px 8px;border-radius:8px}
+/* logos beside timeline entries */
+.route li.haslg{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:14px}
+.route .lg{width:52px;height:52px;margin-top:-4px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:6px;padding:4px}
+.route .lg img{max-width:100%;max-height:100%;display:block}
+.route .lg:empty{background:none;border-color:transparent}
+/* footer: NCU logo */
+footer .wrap{align-items:center}
+.fbrand{display:inline-flex;align-items:center;gap:14px}
+.ncu{display:block;line-height:0;background:#fff;border-radius:4px;padding:3px}
+.ncu img{height:52px;width:auto}
+@media(max-width:860px){.factlist{grid-template-columns:minmax(0,1fr);grid-auto-flow:row;grid-template-rows:none}}
+@media(max-width:600px){#research .tags{grid-template-columns:repeat(2,minmax(0,1fr))}.factlist>div{grid-template-columns:5.5em minmax(0,1fr)}.photoband p{font-size:19px}.pi .alt{display:block;margin:4px 0 0}}
+/* transparent logos: no white boxes */
+.lablogo{background:none;padding:0;border-radius:0}
+.brandmark{background:none;border-radius:0;width:auto;height:32px}
+.route .lg{background:none;border:0;padding:0}
+.ncu{background:none;padding:0}
+@media(prefers-color-scheme:dark){.lablogo,.route .lg img,.ncu img,.brandmark{background:#fff;border-radius:4px;padding:3px}}
+/* logo palette: navy #0b2d4f, teal #00806f, green #5fa050, gold #c9a050 */
+:root{--acc:#00806f;--navy:#0b2d4f}
+.sep{border-top:1px solid var(--line)}
+.route::before{width:2px;left:14px;background:color-mix(in srgb,var(--navy) 22%,transparent)}
+.route li::before{border-width:3px;border-color:var(--navy);background:var(--bg)}
+.route li.now::before{border-color:var(--acc);background:var(--acc)}
+/* align dot, logo and text in timeline rows */
+.route li.haslg{grid-template-columns:44px minmax(0,1fr);column-gap:16px;align-items:start}
+.route li.haslg .lg{width:44px;height:44px;margin-top:0}
+.route li.haslg .when{display:block;line-height:1.2;margin:1px 0 2px}
+.route li.haslg h3{margin-top:0}
+.route li.haslg::before{top:11px}
+/* photo band: welcome heading + paragraph */
+.photoband p{font-size:clamp(16px,1.35vw,19px);line-height:1.85;max-width:46em}
+.photoband p+p{margin-top:12px}
+.photoband .welcome{font:700 clamp(24px,2.6vw,34px)/1.3 "Noto Sans TC","Archivo",sans-serif;margin:0 0 16px}
+@media(max-width:600px){.photoband p{font-size:16px}.photoband .welcome{font-size:22px}}
