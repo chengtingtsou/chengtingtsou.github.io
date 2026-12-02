@@ -70,7 +70,6 @@ const awards=[
 ];
 const acad=[
  {w:"2026.08–",zh:"IMBA 副主任",en:"Deputy Programme Director, International MBA",o:"National Central University",now:1},
- {w:"2026.08–",zh:"Aalto × NCU EMBA 副執行長",en:"Deputy Executive Director, Aalto × NCU EMBA",o:"National Central University & Aalto University",now:1},
  {w:"2026.09–",zh:"永續與綠能科技研究學院 合聘助理教授",en:"Assistant Professor (joint), Graduate College of Sustainability and Green Energy",o:"National Central University",now:1},
  {w:"2025.08–",zh:"企業管理學系 助理教授",en:"Assistant Professor, Dept. of Business Administration",o:"National Central University",now:1}
 ];
