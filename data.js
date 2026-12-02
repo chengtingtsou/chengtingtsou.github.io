@@ -49,8 +49,8 @@ const edu=[
 const teach=[
  {zh:"管理學（大一）",en:"Introduction to Management (freshman)",o:"Dept. of Business Administration"},
  {zh:"管理實務（研究所）",en:"Management Practice (graduate)",o:"Dept. of Business Administration"},
- {zh:"組織理論（MBA 一年級／在職專班二年級）",en:"Organizational Theory (1st-year MBA / 2nd-year part-time MBA)",o:"MBA programmes"},
- {zh:"策略管理（MBA 二年級）",en:"Strategy Management (2nd-year MBA)",o:"MBA programmes"}
+ {zh:"組織理論（MBA 一年級／在職專班二年級）",en:"Organizational Theory (1st-year MBA / 2nd-year part-time MBA)",o:"MBA programs"},
+ {zh:"策略管理（MBA 二年級）",en:"Strategy Management (2nd-year MBA)",o:"MBA programs"}
 ];
 const certs=[
  ["Project Management Professional (PMP)","PMP 專案管理師"],
@@ -69,7 +69,7 @@ const awards=[
  {w:"2011",zh:"Achievement Award",en:"Achievement Award",o:"The Boeing Company"}
 ];
 const acad=[
- {w:"2026.08–",zh:"IMBA 副主任",en:"Deputy Programme Director, International MBA",o:"National Central University",now:1},
+ {w:"2026.08–",zh:"IMBA 副主任",en:"Deputy Program Director, International MBA",o:"National Central University",now:1},
  {w:"2026.09–",zh:"永續與綠能科技研究學院 合聘助理教授",en:"Assistant Professor (joint), Graduate College of Sustainability and Green Energy",o:"National Central University",now:1},
  {w:"2025.08–",zh:"企業管理學系 助理教授",en:"Assistant Professor, Dept. of Business Administration",o:"National Central University",now:1}
 ];
@@ -79,15 +79,15 @@ const ind=[
  {lg:"fca",w:"2019.03–2021.01",zh:"車聯網與資訊娛樂產品規劃經理（亞太）；兼進階品牌功能創新經理",en:"Product Planning Manager, Connectivity & Infotainment, APAC; also Innovation Manager, Advanced Brand Features",o:"FCA Fiat Chrysler Automobiles · China",dz:"制定亞太車聯網長期規劃與資訊娛樂功能路線圖，以設計思考為 Jeep 中國開發品牌專屬功能。",de:"Long-range connectivity plan and infotainment roadmap for APAC; design-thinking innovation projects, including brand-specific features for Jeep China."},
  {lg:"alfaromeo",w:"2018.01–2019.04",zh:"車型規劃經理（亞太）／資深產品經理（中國銷售公司）",en:"Vehicle Line Planning Manager, APAC / Sr. Product Manager, China sales company",o:"Alfa Romeo · China",dz:"負責亞太產品策略、定位與長期產品組合規劃。",de:"Product strategy, positioning and long-range portfolio for Asia Pacific and China."},
  {lg:"ford",w:"2016.08–2018.01",zh:"資深產品規劃分析師",en:"Sr. Product Planning Analyst",o:"Ford Motor Company · China",dz:"規劃特殊車型（SVP）與車載娛樂系統，主導 C/CD 平台全車系專案。",de:"Planned Special Vehicle Programs and in-car entertainment across all C/CD platform carlines."},
- {lg:"ford",w:"2013.07–2015.06",zh:"專案經理",en:"Program Manager",o:"Ford Motor Company · Taiwan",dz:"管理亞太車輛個人化與客製配件計畫，帶領跨部門團隊推動 B/C 車系區域專案。",de:"Ran the vehicle personalisation and accessory programmes and B/C carline regional programmes across Asia Pacific."},
+ {lg:"ford",w:"2013.07–2015.06",zh:"專案經理",en:"Program Manager",o:"Ford Motor Company · Taiwan",dz:"管理亞太車輛個人化與客製配件計畫，帶領跨部門團隊推動 B/C 車系區域專案。",de:"Ran the vehicle personalization and accessory programs and B/C carline regional programs across Asia Pacific."},
  {lg:"ase",w:"2012.02–2013.06",zh:"策略規劃工程師",en:"Strategy Planning Engineer",o:"ASE Group · Taiwan"},
- {lg:"boeing",w:"2011.01–2011.06",zh:"華盛頓大學學生研究員，787 夢想客機專案",en:"UW Student Researcher, 787 Dreamliner project",o:"Boeing · USA",dz:"為次世代客機概念中心設計組裝產線並以實際資料進行模擬。",de:"Designed and simulated an assembly line for the next-generation airplane concept centre."},
+ {lg:"boeing",w:"2011.01–2011.06",zh:"華盛頓大學學生研究員，787 夢想客機專案",en:"UW Student Researcher, 787 Dreamliner project",o:"Boeing · USA",dz:"為次世代客機概念中心設計組裝產線並以實際資料進行模擬。",de:"Designed and simulated an assembly line for the next-generation airplane concept center."},
  {lg:"ncku",w:"2008.09–2009.09",zh:"助理分析師，嘉義市綜合發展計畫",en:"Assistant Analyst, Chiayi City Comprehensive Development Project",o:"National Land Development Center · Taiwan"}
 ];
 
 /* 公告：最新的放最上面。l:"zh" 或 "en" 代表只在該語言顯示 */
 const news=[
- {d:"2026.11.30",cz:"獲獎",ce:"Award",tz:"鄒承廷老師獲選國立中央大學 2027 年國鼎青年學者",te:"Dr Cheng-Ting Tsou named a 2027 Kuo-Ting Young Scholar by National Central University",bz:"鄒老師繼 2026 年後，再度獲選國立中央大學國鼎青年學者。",be:"Dr Tsou has been selected as an NCU Kuo-Ting Young Scholar for a second year, following the 2026 award."},
+ {d:"2026.11.30",cz:"獲獎",ce:"Award",tz:"鄒承廷老師獲選國立中央大學 2027 年國鼎青年學者",te:"Dr. Cheng-Ting Tsou named a 2027 Kuo-Ting Young Scholar by National Central University",bz:"鄒老師繼 2026 年後，再度獲選國立中央大學國鼎青年學者。",be:"Dr. Tsou has been selected as an NCU Kuo-Ting Young Scholar for a second year, following the 2026 award."},
  {d:"2026.10.05",l:"en",cz:"媒體報導",ce:"In the media",tz:"格拉斯哥大學亞當斯密商學院校友專訪",te:"Alumni profile: Cheng-ting (Steven) Tsou, PhD in Management, 2025",bz:"",be:"Adam Smith Business School, University of Glasgow",u:"https://www.gla.ac.uk/schools/business/alumni/alumniprofiles/headline_1295665_en.html"},
  {d:"2026.09.25",cz:"論文刊登",ce:"Publication",tz:"〈綠能轉型治理機制在邊陲地區的重構：以金門為例〉刊登於《產業與管理論壇》第 28 卷第 3 期",te:"“Reconfiguring governance mechanisms of green energy transition in peripheral regions: The case of Kinmen” published in Industry and Management Forum, 28(3)",bz:"鄒承廷、洪于婷合著，以金門為例，探討綠能轉型治理機制在邊陲地區如何重構。",be:"Co-authored with Yu-Ting Hung, the article examines how green energy transition governance is reconfigured in peripheral regions, using Kinmen as the case.",u:"https://www.if.itri.org.tw/ArticleView.aspx?v=357"},
  {d:"2026.07.17",cz:["研討會發表","獲獎"],ce:["Conference","Award"],tz:"〈Rethinking the multi-level perspective from the periphery: Comparing Kinmen and Northern Ireland〉於 IAM2026S 發表並獲最佳論文獎",te:"“Rethinking the multi-level perspective from the periphery: Comparing Kinmen and Northern Ireland” wins the Best Paper Award at IAM2026S",bz:"鄒承廷、洪于婷合著，於日本金澤舉行的創新與管理國際研討會（IAM2026 Summer）發表。",be:"Co-authored with Yu-Ting Hung and presented at the International Conference on Innovation and Management (IAM2026 Summer), Kanazawa, Japan."},
@@ -95,6 +95,6 @@ const news=[
  {d:"2026.05.26",l:"zh",cz:"媒體報導",ce:"In the media",tz:"飛行汽車不只是「會飛的車」 中大鄒承廷解析低空經濟下的新產業形成",te:"",bz:"經濟日報・產學研訓",be:"",u:"https://money.udn.com/money/story/5723/9525009"},
  {d:"2026.05.25",l:"en",cz:"媒體報導",ce:"In the media",tz:"",te:"The rise of the low-altitude economy: NCU Assistant Professor Cheng-Ting Tsou analyzes the emergence of the flying car industry",bz:"",be:"NCU News, Academic News",u:"https://ncusec.ncu.edu.tw/news/en/headlines_content.php?H_ID=4688"},
  {d:"2025.11.18",cz:"論文刊登",ce:"Publication",tz:"〈From carrying capacity to destination resilience: An indicator framework for island tourism〉刊登於 Tourism Geographies",te:"“From carrying capacity to destination resilience: An indicator framework for island tourism” published in Tourism Geographies",bz:"洪于婷、鄒承廷合著，提出島嶼觀光從承載量走向目的地韌性的指標架構。",be:"Co-authored with Yu-Ting Hung, the article proposes an indicator framework for island tourism that moves from carrying capacity to destination resilience.",u:"https://doi.org/10.1080/14616688.2025.2588628"},
- {d:"2025.11.17",cz:"論文刊登",ce:"Publication",tz:"〈Rethinking transitions through dual-regime dynamics: The emergence of the flying car sector in China〉刊登於 Technological Forecasting and Social Change",te:"“Rethinking transitions through dual-regime dynamics: The emergence of the flying car sector in China” published in Technological Forecasting and Social Change",bz:"鄒承廷單一作者，以中國飛行汽車產業的形成為例，探討雙體制動態下的產業轉型。",be:"Sole-authored by Dr Tsou, the article examines transitions through dual-regime dynamics, using the emergence of China’s flying car sector.",u:"https://doi.org/10.1016/j.techfore.2025.124435"},
+ {d:"2025.11.17",cz:"論文刊登",ce:"Publication",tz:"〈Rethinking transitions through dual-regime dynamics: The emergence of the flying car sector in China〉刊登於 Technological Forecasting and Social Change",te:"“Rethinking transitions through dual-regime dynamics: The emergence of the flying car sector in China” published in Technological Forecasting and Social Change",bz:"鄒承廷單一作者，以中國飛行汽車產業的形成為例，探討雙體制動態下的產業轉型。",be:"Sole-authored by Dr. Tsou, the article examines transitions through dual-regime dynamics, using the emergence of China’s flying car sector.",u:"https://doi.org/10.1016/j.techfore.2025.124435"},
  {d:"2025.08.10",cz:"論文刊登",ce:"Publication",tz:"〈Understanding external drivers of technology transfer and diffusion through an extended multi-level perspective framework: The case of automotive electrification in China〉刊登於 Asian Journal of Technology Innovation",te:"“Understanding external drivers of technology transfer and diffusion through an extended multi-level perspective framework: The case of automotive electrification in China” published in Asian Journal of Technology Innovation",bz:"鄒承廷與 Zhuolin Bao 合著，以中國汽車電動化為例，透過延伸的多層次觀點架構探討技術移轉與擴散的外部驅動因素。",be:"Co-authored with Zhuolin Bao, the article uses an extended multi-level perspective framework to examine external drivers of technology transfer and diffusion in China’s automotive electrification.",u:"https://doi.org/10.1080/19761597.2025.2543787"}
 ];
