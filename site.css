@@ -224,3 +224,23 @@ html[data-lang=zh] nav .brand .zh,html[data-lang=en] nav .brand .en{display:bloc
 footer .visitsrow{display:flex;justify-content:flex-end;padding-top:0;margin-top:-8px}
 #visits{font-size:13px;color:var(--mute)}
 @media(max-width:600px){nav .links{flex-wrap:nowrap}nav .links a{font-size:14px;padding:8px 2px;white-space:nowrap}}
+/* university identity bar */
+.unibar{background:#0b2d4f;color:#fff;font-size:13px}
+.unibar .wrap{display:flex;align-items:center;justify-content:space-between;gap:6px 20px;padding:6px max(5vw,16px);flex-wrap:wrap}
+.unibar a{color:#fff;text-decoration:none}
+.unibar a:hover{text-decoration:underline;text-underline-offset:3px}
+.uni{display:inline-flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.02em}
+.uni img{height:24px;width:auto;display:block}
+.uni .ue{font-weight:400;opacity:.85}
+.ulinks{display:flex;gap:4px 18px;flex-wrap:wrap}
+.ulinks a{opacity:.9}
+@media(max-width:600px){
+.unibar{font-size:12px}
+.unibar .wrap{padding:5px 16px;flex-wrap:nowrap}
+html[data-lang=zh] .uni .ue,html[data-lang=en] .uni .uz{display:none}
+.ulinks{gap:12px;flex-wrap:nowrap;white-space:nowrap}
+.ulinks a:nth-child(2) .zh{font-size:0}.ulinks a:nth-child(2) .zh::after{content:"IMBA";font-size:12px}
+.ulinks a:nth-child(1) .en{font-size:0}.ulinks a:nth-child(1) .en::after{content:"Business Admin.";font-size:12px}
+.ulinks a:nth-child(2) .en{font-size:0}.ulinks a:nth-child(2) .en::after{content:"IMBA";font-size:12px}
+}
+@media(max-width:600px){.uni{white-space:nowrap}}
