@@ -101,7 +101,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 .ghost{visibility:hidden}
 .route .d{margin:4px 0 0;font-size:15px;color:var(--mute);max-width:60ch}
 @media(max-width:860px){.hero,.two,.cols{grid-template-columns:minmax(0,1fr)}.ghost{display:none}}
-@media(max-width:600px){.deptlogo{display:none}#grantList li{grid-template-columns:minmax(0,1fr)}.intro{grid-template-columns:minmax(0,1fr);justify-items:start}nav .links{display:none}.pubs li{grid-template-columns:minmax(0,1fr);gap:4px}.yr{font-size:18px}}
+@media(max-width:600px){.lablogo{display:none}#grantList li{grid-template-columns:minmax(0,1fr)}.intro{grid-template-columns:minmax(0,1fr);justify-items:start}nav .links{display:none}.pubs li{grid-template-columns:minmax(0,1fr);gap:4px}.yr{font-size:18px}}
 .pagehead{padding-bottom:clamp(12px,2vw,24px)}
 .pagehead h1{margin:0}
 nav .links a.on{color:var(--sky);font-weight:700}
@@ -117,3 +117,10 @@ nav .links a.on{color:var(--sky);font-weight:700}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .more{display:inline-block;margin-top:16px;font-weight:600}
 @media(max-width:600px){.news li{grid-template-columns:minmax(0,1fr)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lablogo{align-self:center;display:block;width:clamp(220px,26vw,340px);height:auto;background:#fff;border-radius:10px;padding:6px}
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brandmark{width:32px;height:32px;border-radius:6px;background:#fff;flex:none}
+.steps{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:8px}
+.steps li{display:flex;flex-wrap:wrap;gap:4px 14px;padding:12px 16px;border-radius:10px;background:var(--skyp)}
+.steps b{min-width:6em}
