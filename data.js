@@ -60,8 +60,8 @@ const certs=[
 const awards=[
  {w:"2027",zh:"國鼎青年學者",en:"Kuo-Ting Young Scholar",o:"National Central University",now:1},
  {w:"2026",zh:"國鼎青年學者",en:"Kuo-Ting Young Scholar",o:"National Central University",now:1},
- {w:"2026",zh:"最佳論文獎（IAM2026S）",en:"Best Paper Award, IAM2026S",o:"International Conference on Innovation and Management, Kanazawa, Japan",now:1},
- {w:"2021",zh:"傑出管理培訓生導師",en:"Outstanding Management Trainee Mentor",o:"XPeng Motors, Guangzhou"},
+ {w:"2026",zh:"最佳論文獎（IAM2026S）",en:"Best Paper Award, IAM2026S",o:"International Conference on Innovation and Management, Japan",now:1},
+ {w:"2021",zh:"傑出管理培訓生導師",en:"Outstanding Management Trainee Mentor",o:"XPeng Motors, China"},
  {w:"2019",zh:"Outstanding Employee Award",en:"Outstanding Employee Award",o:"Fiat Chrysler Automobiles (now part of Stellantis)"},
  {w:"2015",zh:"Eiffel Excellence Scholarship（法國艾菲爾卓越獎學金）",en:"Eiffel Excellence Scholarship",o:"Campus France"},
  {w:"2015",zh:"Ford Asia Pacific Recognition Award",en:"Ford Asia Pacific Recognition Award",o:"Ford Motor Company"},
@@ -75,15 +75,15 @@ const acad=[
  {w:"2025.08–",zh:"企業管理學系 助理教授",en:"Assistant Professor, Dept. of Business Administration",o:"National Central University",now:1}
 ];
 const ind=[
- {lg:"aridge",w:"2022.04–2023.05",zh:"資深產品規劃經理，飛行汽車與 eVTOL",en:"Senior Product Planning Manager, Flying Car & eVTOL",o:"ARIDGE（小鵬匯天）· Guangzhou",dz:"制定 eVTOL 與飛行汽車產品策略及中長期產品規劃，建立市場預測模型與產品規劃團隊流程。",de:"Product strategy and mid- to long-term plans for eVTOL and flying cars; market-forecast models; built the planning team's processes."},
- {lg:"xpeng",w:"2021.01–2022.04",zh:"歐洲市場車型需求管理負責人",en:"Head of Carline Requirement Management, EU Market",o:"XPENG · Guangzhou",dz:"從零組建橫跨歐洲與中國的 6 人團隊，依市場進入策略規劃海外產品組合。",de:"Built a six-person team across Europe and China from scratch; shaped the overseas portfolio around the market-entry strategy."},
- {lg:"fca",w:"2019.03–2021.01",zh:"車聯網與資訊娛樂產品規劃經理（亞太）；兼進階品牌功能創新經理",en:"Product Planning Manager, Connectivity & Infotainment, APAC; also Innovation Manager, Advanced Brand Features",o:"FCA Fiat Chrysler Automobiles · Shanghai",dz:"制定亞太車聯網長期規劃與資訊娛樂功能路線圖，以設計思考為 Jeep 中國開發品牌專屬功能。",de:"Long-range connectivity plan and infotainment roadmap for APAC; design-thinking innovation projects, including brand-specific features for Jeep China."},
- {lg:"alfaromeo",w:"2018.01–2019.04",zh:"車型規劃經理（亞太）／資深產品經理（中國銷售公司）",en:"Vehicle Line Planning Manager, APAC / Sr. Product Manager, China sales company",o:"Alfa Romeo · Shanghai",dz:"負責亞太產品策略、定位與長期產品組合規劃。",de:"Product strategy, positioning and long-range portfolio for Asia Pacific and China."},
- {lg:"ford",w:"2016.08–2018.01",zh:"資深產品規劃分析師",en:"Sr. Product Planning Analyst",o:"Ford Motor Company · Shanghai",dz:"規劃特殊車型（SVP）與車載娛樂系統，主導 C/CD 平台全車系專案。",de:"Planned Special Vehicle Programs and in-car entertainment across all C/CD platform carlines."},
+ {lg:"aridge",w:"2022.04–2023.05",zh:"資深產品規劃經理，飛行汽車與 eVTOL",en:"Senior Product Planning Manager, Flying Car & eVTOL",o:"ARIDGE（小鵬匯天）· China",dz:"制定 eVTOL 與飛行汽車產品策略及中長期產品規劃，建立市場預測模型與產品規劃團隊流程。",de:"Product strategy and mid- to long-term plans for eVTOL and flying cars; market-forecast models; built the planning team's processes."},
+ {lg:"xpeng",w:"2021.01–2022.04",zh:"歐洲市場車型需求管理負責人",en:"Head of Carline Requirement Management, EU Market",o:"XPENG · China",dz:"從零組建橫跨歐洲與中國的 6 人團隊，依市場進入策略規劃海外產品組合。",de:"Built a six-person team across Europe and China from scratch; shaped the overseas portfolio around the market-entry strategy."},
+ {lg:"fca",w:"2019.03–2021.01",zh:"車聯網與資訊娛樂產品規劃經理（亞太）；兼進階品牌功能創新經理",en:"Product Planning Manager, Connectivity & Infotainment, APAC; also Innovation Manager, Advanced Brand Features",o:"FCA Fiat Chrysler Automobiles · China",dz:"制定亞太車聯網長期規劃與資訊娛樂功能路線圖，以設計思考為 Jeep 中國開發品牌專屬功能。",de:"Long-range connectivity plan and infotainment roadmap for APAC; design-thinking innovation projects, including brand-specific features for Jeep China."},
+ {lg:"alfaromeo",w:"2018.01–2019.04",zh:"車型規劃經理（亞太）／資深產品經理（中國銷售公司）",en:"Vehicle Line Planning Manager, APAC / Sr. Product Manager, China sales company",o:"Alfa Romeo · China",dz:"負責亞太產品策略、定位與長期產品組合規劃。",de:"Product strategy, positioning and long-range portfolio for Asia Pacific and China."},
+ {lg:"ford",w:"2016.08–2018.01",zh:"資深產品規劃分析師",en:"Sr. Product Planning Analyst",o:"Ford Motor Company · China",dz:"規劃特殊車型（SVP）與車載娛樂系統，主導 C/CD 平台全車系專案。",de:"Planned Special Vehicle Programs and in-car entertainment across all C/CD platform carlines."},
  {lg:"ford",w:"2013.07–2015.06",zh:"專案經理",en:"Program Manager",o:"Ford Motor Company · Taiwan",dz:"管理亞太車輛個人化與客製配件計畫，帶領跨部門團隊推動 B/C 車系區域專案。",de:"Ran the vehicle personalisation and accessory programmes and B/C carline regional programmes across Asia Pacific."},
  {lg:"ase",w:"2012.02–2013.06",zh:"策略規劃工程師",en:"Strategy Planning Engineer",o:"ASE Group · Taiwan"},
- {lg:"boeing",w:"2011.01–2011.06",zh:"華盛頓大學學生研究員，787 夢想客機專案",en:"UW Student Researcher, 787 Dreamliner project",o:"Boeing · Seattle",dz:"為次世代客機概念中心設計組裝產線並以實際資料進行模擬。",de:"Designed and simulated an assembly line for the next-generation airplane concept centre."},
- {lg:"ncku",w:"2008.09–2009.09",zh:"助理分析師，嘉義市綜合發展計畫",en:"Assistant Analyst, Chiayi City Comprehensive Development Project",o:"National Land Development Center · Tainan"}
+ {lg:"boeing",w:"2011.01–2011.06",zh:"華盛頓大學學生研究員，787 夢想客機專案",en:"UW Student Researcher, 787 Dreamliner project",o:"Boeing · USA",dz:"為次世代客機概念中心設計組裝產線並以實際資料進行模擬。",de:"Designed and simulated an assembly line for the next-generation airplane concept centre."},
+ {lg:"ncku",w:"2008.09–2009.09",zh:"助理分析師，嘉義市綜合發展計畫",en:"Assistant Analyst, Chiayi City Comprehensive Development Project",o:"National Land Development Center · Taiwan"}
 ];
 
 /* 公告：最新的放最上面。l:"zh" 或 "en" 代表只在該語言顯示 */
