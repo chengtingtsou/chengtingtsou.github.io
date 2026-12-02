@@ -16,12 +16,13 @@ put("teach",()=>route(teach));
 put("awards",()=>route(awards));
 put("certs",()=>certs.map(c=>`<li><span class="zh">${esc(c[1])}</span><span class="en">${esc(c[0])}</span></li>`).join(""));
 
-const nitem=n=>`<li class="${n.l||""}" data-c="${esc(n.ce)}"><span class="nd">${esc(n.d)}</span><div><span class="nc"><span class="zh">${esc(n.cz)}</span><span class="en">${esc(n.ce)}</span></span><div class="nt">${n.u?`<a href="${esc(n.u)}">`:""}<span class="zh">${esc(n.tz)}</span><span class="en">${esc(n.te)}</span>${n.u?"</a>":""}</div>${(n.bz||n.be)?`<p class="nb"><span class="zh">${esc(n.bz)}</span><span class="en">${esc(n.be)}</span></p>`:""}</div></li>`;
+const cats_of=n=>[].concat(n.ce).map((e,i)=>[e,[].concat(n.cz)[i]]);
+const nitem=n=>`<li class="${n.l||""}" data-c="${esc([].concat(n.ce).join("|"))}"><span class="nd">${esc(n.d)}</span><div>${cats_of(n).map(([e,z])=>`<span class="nc"><span class="zh">${esc(z)}</span><span class="en">${esc(e)}</span></span>`).join(" ")}<div class="nt">${n.u?`<a href="${esc(n.u)}">`:""}<span class="zh">${esc(n.tz)}</span><span class="en">${esc(n.te)}</span>${n.u?"</a>":""}</div>${(n.bz||n.be)?`<p class="nb"><span class="zh">${esc(n.bz)}</span><span class="en">${esc(n.be)}</span></p>`:""}</div></li>`;
 put("latestNews",()=>[...news.filter(n=>n.l!=="en").slice(0,3).map(n=>({...n,l:"zh"})),...news.filter(n=>n.l!=="zh").slice(0,3).map(n=>({...n,l:"en"}))].map(nitem).join(""));
 put("newsList",()=>news.map(nitem).join(""));
 const fl=document.getElementById("filters");
-if(fl){const cats=[...new Map(news.map(n=>[n.ce,n.cz])).entries()];fl.innerHTML=`<button type="button" data-f="" aria-pressed="true"><span class="zh">全部</span><span class="en">All</span></button>`+cats.map(([e,z])=>`<button type="button" data-f="${esc(e)}" aria-pressed="false"><span class="zh">${esc(z)}</span><span class="en">${esc(e)}</span></button>`).join("");
-fl.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;const f=b.dataset.f;fl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll("#newsList li").forEach(li=>{li.hidden=!!f&&li.dataset.c!==f})})}
+if(fl){const cats=[...new Map(news.flatMap(cats_of)).entries()];fl.innerHTML=`<button type="button" data-f="" aria-pressed="true"><span class="zh">全部</span><span class="en">All</span></button>`+cats.map(([e,z])=>`<button type="button" data-f="${esc(e)}" aria-pressed="false"><span class="zh">${esc(z)}</span><span class="en">${esc(e)}</span></button>`).join("");
+fl.addEventListener("click",ev=>{const b=ev.target.closest("button");if(!b)return;const f=b.dataset.f;fl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));document.querySelectorAll("#newsList li").forEach(li=>{li.hidden=!!f&&!li.dataset.c.split("|").includes(f)})})}
 const page=document.body.dataset.page;document.querySelectorAll("nav .links a").forEach(a=>{if(a.dataset.p===page)a.classList.add("on")});
 const root=document.documentElement,btn=document.getElementById("langBtn");
 const setLang=l=>{root.dataset.lang=l;root.lang=l==="zh"?"zh-Hant":"en";btn.textContent=l==="zh"?"EN":"中文";try{localStorage.setItem("lang",l)}catch(e){}};
