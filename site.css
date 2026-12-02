@@ -269,3 +269,8 @@ nav.topnav{background:#0b2d4f;border-bottom:0;backdrop-filter:none;color:#fff}
 .footlinks{display:block;width:100%}
 }
 .topnav .wrap{max-width:1400px;flex-wrap:nowrap}
+/* subpage header: title left, full lab logo right */
+.pagehead .phgrid{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px}
+.pagehead h1{margin:0}
+.phlogo{display:block;width:clamp(220px,26vw,340px);height:auto}
+@media(max-width:600px){.pagehead .phgrid{grid-template-columns:minmax(0,1fr);gap:14px}.phlogo{width:210px;order:-1}}
