@@ -82,7 +82,7 @@
   <span class="footlinks"><a href="https://www.mgt.ncu.edu.tw/" target="_blank" rel="noopener"><span class="zh">管理學院</span><span class="en">School of Management</span></a> · <a href="https://ba.mgt.ncu.edu.tw/" target="_blank" rel="noopener"><span class="zh">企業管理學系</span><span class="en">Business Administration</span></a> · <a href="https://imba.mgt.ncu.edu.tw/" target="_blank" rel="noopener">IMBA</a></span>
   <span id="visits" hidden></span>
 </div></footer>
-<script src="data.js?v=20261202am"></script>
+<script src="data.js?v=20261202an"></script>
 <script src="site.js?v=20261202s"></script>
 <script>
 fetch("https://itslab.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():Promise.reject()).then(d=>{const n=parseInt(String(d.count).replace(/\D/g,""),10);if(!n)return;const el=document.getElementById("visits");el.innerHTML='<span class="zh">本站累計訪客人次：'+n.toLocaleString("en-US")+'</span><span class="en">Total visitors: '+n.toLocaleString("en-US")+'</span>';el.hidden=false}).catch(()=>{});
