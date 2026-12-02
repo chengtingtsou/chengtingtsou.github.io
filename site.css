@@ -244,3 +244,28 @@ html[data-lang=zh] .uni .ue,html[data-lang=en] .uni .uz{display:none}
 .ulinks a:nth-child(2) .en{font-size:0}.ulinks a:nth-child(2) .en::after{content:"IMBA";font-size:12px}
 }
 @media(max-width:600px){.uni{white-space:nowrap}}
+/* single navy navigation bar (NCU identity + menu) */
+nav.topnav{background:#0b2d4f;border-bottom:0;backdrop-filter:none;color:#fff}
+.topnav .wrap{display:flex;align-items:center;gap:8px 22px;padding:10px max(5vw,16px)}
+.topnav a{color:#fff;text-decoration:none}
+.uniside{display:flex;align-items:center;gap:14px;margin-right:auto;min-width:0}
+.topnav .uni{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;white-space:nowrap}
+.topnav .uni img{height:28px;width:auto;display:block}
+.topnav .ulinks{display:flex;gap:14px;font-size:13px;padding-left:14px;border-left:1px solid rgba(255,255,255,.35);white-space:nowrap}
+.topnav .ulinks a{opacity:.85}
+.topnav .uni:hover,.topnav .ulinks a:hover{text-decoration:underline;text-underline-offset:3px;opacity:1}
+.topnav .links a{color:#fff;opacity:.9}
+.topnav .links a:hover{opacity:1;color:#fff;text-decoration:underline;text-underline-offset:6px}
+.topnav .links a.on{color:#e3c27a;opacity:1;font-weight:700}
+.topnav .lang{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.7)}
+.topnav .lang:hover{background:#fff;color:#0b2d4f}
+.footlinks{display:none;font-size:14px}
+@media(max-width:1240px){.topnav .ulinks{display:none}}
+@media(max-width:600px){
+.topnav .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:8px 16px}
+.uniside{grid-column:1;grid-row:1;margin:0}
+.topnav .lang{grid-column:2;grid-row:1}
+.topnav .links{display:flex!important;grid-column:1/-1;grid-row:2;justify-content:space-between;gap:0;border-top:1px solid rgba(255,255,255,.25);padding-top:2px;flex-wrap:nowrap}
+.footlinks{display:block;width:100%}
+}
+.topnav .wrap{max-width:1400px;flex-wrap:nowrap}
