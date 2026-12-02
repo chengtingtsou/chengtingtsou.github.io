@@ -274,3 +274,4 @@ nav.topnav{background:#0b2d4f;border-bottom:0;backdrop-filter:none;color:#fff}
 .pagehead h1{margin:0}
 .phlogo{display:block;width:clamp(220px,26vw,340px);height:auto}
 @media(max-width:600px){.pagehead .phgrid{grid-template-columns:minmax(0,1fr);gap:14px}.phlogo{width:210px;order:-1}}
+.factlist>div{align-items:center;align-content:center}
