@@ -35,7 +35,7 @@ const wps=[
  {a:"Hung, Y.-T., & Tsou, C.-T.",t:"Designing competency-based tourism learning: Integrating reciprocal teaching and action learning in an introductory course",sz:"《教育學刊》",se:"Educational Review (National Kaohsiung Normal University)"},
  {a:"Tsou, C.-T., & Kim, D.-H.",t:"Cross-context capability reconfiguration: Evidence from Chinese automakers in Europe"},
  {a:"Tsou, C.-T., Hung, Y.-T., & Kim, D.-H.",t:"Governing sustainability transitions under institutional asymmetry: Governance linkages across non-core contexts"},
- {a:"Tsou, C.-T., Chen, M.-H., & Kim, D.-H.",t:"Selective absence in socio-technical transitions: Taiwan’s automotive electrification under geopolitical constraints"},
+ {a:"Tsou, C.-T., & Kim, D.-H.",t:"Selective absence in socio-technical transitions: Taiwan’s automotive electrification under geopolitical constraints"},
  {a:"Tsou, C.-T., & Kim, D.-H.",t:"Benchmarking as an interpretive process: Understanding patterned divergence under a dominant design"}
 ];
 const edu=[
