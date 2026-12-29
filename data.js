@@ -20,13 +20,17 @@ const grants=[
 const cohorts=[
  {zh:"115 學年度入學",en:"Cohort 2026",g:[
   {zh:"企業管理學系碩士班（MBA）",en:"MBA",n:["莊蜜兒","陳書媛"]},
+  {zh:"企業管理學系碩士在職專班",en:"Part-time MBA",n:["魏華德"]},
   {zh:"國際企業管理碩士學位學程（IMBA）",en:"International MBA (IMBA)",n:["陳泯亨"]},
-  {zh:"永續領導力碩士學位學程",en:"MBA in Sustainability Leadership",n:["藍心儀"]}]},
+  {zh:"永續領導力碩士學位學程",en:"MBA in Sustainability Leadership",n:["藍心儀","薛珮旻"]}]},
  {zh:"114 學年度入學",en:"Cohort 2025",g:[
   {zh:"企業管理學系碩士班（MBA）",en:"MBA",n:["稅正祺","廖茄琁","蔡乙瑄","盖建舟"]},
   {zh:"國際企業管理碩士學位學程（IMBA）",en:"International MBA (IMBA)",n:["楊詠倫"]}]}
 ];
-const enName={"稅正祺":"Cheng-Chi Shui","廖茄琁":"Chia-Hsuan Liao","蔡乙瑄":"Yi-Hsuan Tsai","盖建舟":"Jian Zhou Ge","楊詠倫":"Yong-Lun Yang","莊蜜兒":"Mi-Erh Chuang","陳書媛":"Shu-Yuan Chen","陳泯亨":"Min-Heng Chen","藍心儀":"Hsin-Yi Lan"};
+const enName={"稅正祺":"Cheng-Chi Shui","廖茄琁":"Chia-Hsuan Liao","蔡乙瑄":"Yi-Hsuan Tsai","盖建舟":"Jian Zhou Ge","楊詠倫":"Yong-Lun Yang","莊蜜兒":"Mi-Erh Chuang","陳書媛":"Shu-Yuan Chen","陳泯亨":"Min-Heng Chen","藍心儀":"Hsin-Yi Lan","薛珮旻":"Peimin Hsueh","魏華德":"Walter Wei"};
+const acts=[
+ {src:"acts/2026-12-26-dinner.jpg",w:1477,h:1108,zh:"2026.12.26 研究室聚餐・雲南人家",en:"Lab dinner, December 26, 2026"}
+];
 const ra={"蔡乙瑄":["國科會計畫研究助理","NSTC research assistant"],"陳泯亨":["國科會計畫研究助理","NSTC research assistant"],"莊蜜兒":["國科會計畫研究助理","NSTC research assistant"],"陳書媛":["系所研究助理","Department research assistant"]};
 const wps=[
  {a:"Tsou, C.-T., & Bao, Z.",t:"Public opinion and strategic responses under institutional pressure: The internationalization of China’s new energy vehicle sector",sz:"Asia Pacific Journal of Management",se:"Asia Pacific Journal of Management"},

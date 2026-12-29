@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=20261202ap">
+<link rel="stylesheet" href="site.css?v=20261229a">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="logo-mark.png">
 </head>
@@ -94,8 +94,8 @@
   <span class="footlinks"><a href="https://www.mgt.ncu.edu.tw/" target="_blank" rel="noopener"><span class="zh">管理學院</span><span class="en">School of Management</span></a> · <a href="https://ba.mgt.ncu.edu.tw/" target="_blank" rel="noopener"><span class="zh">企業管理學系</span><span class="en">Business Administration</span></a> · <a href="https://imba.mgt.ncu.edu.tw/" target="_blank" rel="noopener">IMBA</a></span>
   <span id="visits"><span class="zh">本站累計訪客人次：0</span><span class="en">Total visitors: 0</span></span>
 </div></footer>
-<script src="data.js?v=20261202an"></script>
-<script src="site.js?v=20261202aq"></script>
+<script src="data.js?v=20261229a"></script>
+<script src="site.js?v=20261229a"></script>
 <script>
 fetch("https://itslab.goatcounter.com/counter/TOTAL.json").then(r=>r.ok?r.json():Promise.reject()).then(d=>{const n=parseInt(String(d.count).replace(/\D/g,""),10)||0;const el=document.getElementById("visits");el.innerHTML='<span class="zh">本站累計訪客人次：'+n.toLocaleString("en-US")+'</span><span class="en">Total visitors: '+n.toLocaleString("en-US")+'</span>';el.hidden=false}).catch(()=>{});
 </script>

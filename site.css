@@ -294,3 +294,11 @@ a.more{color:var(--sky)}
 .pager .jump input{width:58px;height:36px;font:inherit;font-size:15px;text-align:center;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
 .pager .jump button{height:36px;min-width:0;padding:0 14px}
 @media(max-width:600px){.pager .jump{margin:6px 0 0;width:100%;justify-content:center}}
+
+/* lab activities */
+.acts-wrap{margin-top:28px}
+.acts-wrap h3{font-size:20px;margin:0 0 14px}
+.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:20px}
+.act{margin:0}
+.act img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.act figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
